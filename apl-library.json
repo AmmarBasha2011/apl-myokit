@@ -1,0 +1,20 @@
+{
+  "name": "myokit",
+  "package": "myokit",
+  "version": "1.0.0",
+  "title": "مكتبة myokit للغة APL",
+  "description": "مكتبة myokit للغة APL. كلمات عربية للغة APL تلف حزمة myokit.",
+  "entry": "myokit_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "myokit"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "myokit"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-myokit"
+}
